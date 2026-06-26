@@ -1,0 +1,115 @@
+body{
+    background:linear-gradient(
+        135deg,
+        lavender,
+        aliceblue,
+        lavenderblush,
+        mistyrose
+    );
+    color:dimgray;
+}
+
+nav{
+    background:rgba(255,255,255,0.8);
+    backdrop-filter:blur(15px);
+}
+
+.logo{
+    color:mediumorchid;
+}
+
+nav ul li a{
+    color:slategray;
+}
+
+nav ul li a:hover{
+    color:mediumorchid;
+}
+
+.hero-text h1{
+    color:darkslateblue;
+}
+
+.hero-text span{
+    color:mediumorchid;
+}
+
+.hero-text h2{
+    color:plum;
+}
+
+.hero-text p{
+    color:gray;
+}
+
+.hero-img img{
+    border:6px solid white;
+    box-shadow:0 0 25px thistle;
+}
+
+.btn{
+    background:linear-gradient(
+        90deg,
+        thistle,
+        plum
+    );
+    color:white;
+}
+
+.btn:hover{
+    background:linear-gradient(
+        90deg,
+        plum,
+        mediumorchid
+    );
+}
+
+section{
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(15px);
+    color:dimgray;
+}
+
+section h2{
+    color:mediumorchid;
+}
+
+.skill{
+    background:linear-gradient(
+        135deg,
+        lavender,
+        thistle
+    );
+    color:darkslateblue;
+}
+
+.skill:hover{
+    background:linear-gradient(
+        135deg,
+        thistle,
+        plum
+    );
+    color:white;
+}
+
+.project-card{
+    background:white;
+    border-left:5px solid mediumorchid;
+}
+
+.project-card h3{
+    color:mediumorchid;
+}
+
+.cert-card{
+    background:linear-gradient(
+        135deg,
+        lavenderblush,
+        thistle
+    );
+}
+
+footer{
+    background:lavender;
+    color:darkslateblue;
+}

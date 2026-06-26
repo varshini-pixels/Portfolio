@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: white;
+    font-family: Georgia, serif;
+}
+
+h1 {
+    text-align: center;
+    color:   blue;
+   
+}
+
+.main-box {
+    width: 100%;
+    height: 700px;
+    background: grey;   
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.form-box {
+    width: 350px;
+    height: 550px;
+    background: pink;
+    padding: 50px 40px;
+    color: white;
+    font-size: 20px;
+}
+
+.content-box {
+    width: 350px;
+    height: 550px;
+    background: blue;
+    padding: 60px 40px;
+    color: white;
+}
+
+.content-box h2 {
+    font-size: 55px;
+    margin-bottom: 40px;
+}
+
+.content-box p {
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 220px;
+    height: 30px;
+}
+
+button {
+    padding: 8px 15px;
+    font-size: 18px;
+}
